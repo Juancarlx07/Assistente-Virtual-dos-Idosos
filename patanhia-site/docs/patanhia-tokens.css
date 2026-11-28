@@ -1,0 +1,173 @@
+/* Patanhia — generated from tokens.json */
+:root, [data-theme="oliva"] {
+  --oliva-500: #5e6b3c; /* Cor de fundo dominante da marca: site, embalagens, posts e cartão. Texto sobre ela só em creme-100. RGB 94 107 60 · C12 M0 Y44 K58 (aprox.). */
+  --oliva-700: #3f4828; /* Oliva profundo: painéis e cartões sobre oliva-500, texto de botão sobre creme-100 e ilustrações em fundo claro. RGB 63 72 40 · C12 M0 Y44 K72 (aprox.). */
+  --oliva-300: #8a9563; /* Oliva claro: apenas decorativo (padrões, linhas finas). Não usar para texto. RGB 138 149 99 · C7 M0 Y34 K42 (aprox.). */
+  --salvia-200: #c9cdb0; /* Sálvia: bordas de controle sobre oliva-500 (3,5:1) e fundos de apoio em peças claras. RGB 201 205 176 · C2 M0 Y14 K20 (aprox.). */
+  --terracota-500: #c4663f; /* Terracota de identidade: grandes blocos de cor, ilustração e etiquetas. Sobre ele, texto em grafite-900 só a partir de 24px. RGB 196 102 63 · C0 M48 Y68 K23 (aprox.). */
+  --terracota-700: #a24e2c; /* Terracota de texto: botões principais no tema creme, links e destaques sobre creme-100 (4,8:1). RGB 162 78 44 · C0 M52 Y73 K36 (aprox.). */
+  --creme-100: #f4eadb; /* Creme: fundo claro, texto e lettering sobre oliva-500 e oliva-700. RGB 244 234 219 · C0 M4 Y10 K4 (aprox.). */
+  --areia-200: #e7d7bf; /* Areia: fundo secundário em peças claras e embalagens kraft. RGB 231 215 191 · C0 M7 Y17 K9 (aprox.). */
+  --grafite-900: #2e2a27; /* Grafite: texto corrido sobre creme-100 e areia-200; versão monocromática escura do logotipo. RGB 46 42 39 · C0 M9 Y15 K82 (aprox.). */
+  --mostarda-400: #d9a441; /* Mostarda: acento raro (um por peça), ilustração de trilha e selos. Nunca como texto sobre oliva-500. RGB 217 164 65 · C0 M24 Y70 K15 (aprox.). */
+  --superficie: var(--oliva-500); /* Fundo da página e das peças. */
+  --superficie-2: var(--oliva-700); /* Cartões, painéis e blocos de apoio sobre superficie. */
+  --texto: var(--creme-100); /* Todo texto sobre superficie (4,8:1 no tema oliva, 12:1 no creme) e superficie-2. */
+  --texto-suave: #efe6d6; /* Legendas e metadados sobre superficie e superficie-2 (4,6:1 e 5,4:1). No tema oliva a hierarquia vem mais do tamanho do que da cor. */
+  --acao: var(--creme-100); /* Preenchimento do botão principal. */
+  --texto-acao: var(--oliva-700); /* Texto e ícone sobre acao (8,1:1 e 4,8:1). */
+  --borda: var(--salvia-200); /* Borda de botão secundário, campos e divisórias com função (≥3:1). */
+  --linha-decorativa: var(--oliva-300); /* Fios finos sem função, separadores de seção. */
+  --foco: var(--creme-100); /* Anel de foco sólido de 2px, ≥3:1 em superficie e superficie-2. */
+  --destaque: var(--terracota-500); /* Grandes blocos de cor e ilustração. Não usar como fundo de texto pequeno. */
+}
+[data-theme="creme"] {
+  --superficie: var(--creme-100);
+  --superficie-2: var(--areia-200);
+  --texto: var(--grafite-900);
+  --texto-suave: #665d54;
+  --acao: var(--terracota-700);
+  --texto-acao: var(--creme-100);
+  --borda: var(--oliva-500);
+  --linha-decorativa: #d8c6a8;
+  --foco: var(--terracota-700);
+  --destaque: var(--terracota-500);
+}
+:root {
+  --espaco-1: 4px; /* Ajuste fino entre ícone e texto. */
+  --espaco-2: 8px; /* Espaço entre itens de uma lista curta. */
+  --espaco-3: 12px; /* Respiro interno de rótulos e etiquetas. */
+  --espaco-4: 16px; /* Padding de botão (vertical 12, horizontal 22) e de cartões pequenos. */
+  --espaco-5: 24px; /* Padding de cartões e distância entre parágrafo e título. */
+  --espaco-6: 32px; /* Margem de peças pequenas (cartão de visita, tag). */
+  --espaco-7: 48px; /* Separação entre blocos de conteúdo. */
+  --espaco-8: 72px; /* Margem de posts e seções do site. */
+  --raio-pequeno: 6px; /* Etiquetas, campos, chips. */
+  --raio-medio: 16px; /* Cartões e fotos. */
+  --raio-grande: 32px; /* Blocos de cor grandes, embalagens e destaques. */
+  --raio-pilula: 999px; /* Botões e selos. */
+  --font-serifa: "Fraunces", "Cooper Std", Georgia, serif;
+  --font-sans: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  --text-display: 800 64px/64px var(--font-serifa); /* Uma frase por peça: capa de site, post de campanha. */
+  --text-titulo-1: 800 44px/48px var(--font-serifa); /* Título de seção e de post. */
+  --text-titulo-2: 700 30px/36px var(--font-serifa); /* Subseções, títulos de cartão. */
+  --text-afetivo: italic 500 22px/30px var(--font-sans); /* Frases emocionais, assinaturas e citações, em Alegreya Sans itálico. */
+  --text-corpo-g: 400 19px/29px var(--font-sans); /* Abertura de texto e textos curtos de destaque. */
+  --text-corpo: 400 16px/25px var(--font-sans); /* Texto corrido no site, e-mails e embalagens. */
+  --text-legenda: 500 13px/19px var(--font-sans); /* Legendas e informações de apoio. */
+  --text-rotulo: 700 12px/16px var(--font-sans); /* Rótulos, categorias e botões pequenos, em caixa-alta. */
+  --text-botao: 700 16px/20px var(--font-sans); /* Texto de botão, sem caixa-alta. */
+}
+.display {
+  font-family: var(--font-serifa);
+  font-size: 64px;
+  line-height: 64px;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+.titulo-1 {
+  font-family: var(--font-serifa);
+  font-size: 44px;
+  line-height: 48px;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+.titulo-2 {
+  font-family: var(--font-serifa);
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.afetivo {
+  font-family: var(--font-sans);
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 500;
+  letter-spacing: 0;
+  font-style: italic;
+}
+.corpo-g {
+  font-family: var(--font-sans);
+  font-size: 19px;
+  line-height: 29px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.corpo {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 25px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.legenda {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.rotulo {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.botao {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/Fraunces-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("fonts/Fraunces-800.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-400-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-500-Italic.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

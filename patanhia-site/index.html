@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patanhia — Banho com leva e traz, um cão por vez</title>
+<meta name="description" content="Banho e tosa com leva e traz em Duque de Caxias. Um cão por vez, sem espera, e você acompanha tudo pelo WhatsApp.">
+<meta name="theme-color" content="#5E6B3C">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<!-- ÍCONES -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-hide" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9H3v-9Z"/><path d="M9 20v-5h6v5"/></g></symbol>
+    <symbol id="i-shake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 9c2-2 2 2 4 0s2 2 4 0 2 2 4 0 2 2 4 0M4 15c2-2 2 2 4 0s2 2 4 0 2 2 4 0 2 2 4 0"/></g></symbol>
+    <symbol id="i-scratch" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 5c2 4 2 10 0 14M11 4c2 5 2 11 0 16M16 5c2 4 2 10 0 14"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-pix" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12 3 21 12 12 21 3 12Z M8 12h8"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-arrows" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m9 7-5 5 5 5M15 7l5 5-5 5"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8Z"/></symbol>
+    <symbol id="logo-h" viewBox="-23.1 -176.0 822.4 247.0"><path fill="currentColor" d="M43.2 -83.2V-74.5L44.800000000000004 -71.2V21.700000000000003Q44.800000000000004 26.3 45.400000000000006 27.950000000000003Q46.0 29.6 47.300000000000004 30.6L49.0 31.5Q51.0 33.0 52.1 34.75Q53.2 36.5 53.2 39.2Q53.2 42.6 51.1 44.6Q49.0 46.6 45.400000000000006 46.6H9.8Q6.2 46.6 4.1 44.650000000000006Q2.0 42.7 2.0 39.2Q2.0 36.5 3.1 34.8Q4.2 33.1 6.2 31.5L7.6000000000000005 30.6Q8.9 29.700000000000003 9.5 28.0Q10.100000000000001 26.3 10.100000000000001 21.700000000000003V-57.5Q10.100000000000001 -61.2 9.350000000000001 -62.75Q8.6 -64.3 6.800000000000001 -65.3L5.2 -65.8Q2.9000000000000004 -67.2 1.9000000000000001 -68.7Q0.9 -70.2 0.9 -72.60000000000001Q0.9 -75.3 2.5000000000000004 -77.2Q4.1000000000000005 -79.10000000000001 8.200000000000001 -80.80000000000001L22.900000000000002 -87.2Q27.8 -89.4 30.800000000000004 -90.2Q33.800000000000004 -91.0 36.1 -91.0Q39.6 -91.0 41.400000000000006 -88.85Q43.2 -86.7 43.2 -83.2ZM38.7 -56.800000000000004 32.7 -64.0Q40.0 -76.7 49.25 -83.9Q58.5 -91.10000000000001 70.8 -91.10000000000001Q81.10000000000001 -91.10000000000001 88.9 -85.75Q96.7 -80.4 101.1 -70.55000000000001Q105.5 -60.7 105.5 -47.2Q105.5 -31.400000000000002 99.95 -20.25Q94.4 -9.1 84.7 -3.3Q75.0 2.5 62.1 2.5Q51.800000000000004 2.5 44.050000000000004 -2.3000000000000003Q36.300000000000004 -7.1000000000000005 30.6 -16.6L40.0 -28.3Q43.400000000000006 -21.5 47.050000000000004 -18.9Q50.7 -16.3 55.1 -16.3Q59.400000000000006 -16.3 62.7 -19.4Q66.0 -22.5 67.85 -28.5Q69.7 -34.5 69.7 -43.1Q69.7 -52.300000000000004 67.65 -58.2Q65.60000000000001 -64.10000000000001 62.150000000000006 -66.95Q58.7 -69.8 54.1 -69.8Q49.400000000000006 -69.8 45.5 -66.75Q41.6 -63.7 38.7 -56.800000000000004Z M167.3 -15.3V-18.0L164.10000000000002 -18.3V-69.4Q164.10000000000002 -73.60000000000001 162.25 -75.95000000000002Q160.4 -78.30000000000001 156.9 -78.30000000000001Q154.3 -78.30000000000001 152.45000000000002 -76.95000000000002Q150.60000000000002 -75.60000000000001 150.60000000000002 -73.3V-68.7Q150.60000000000002 -61.1 146.10000000000002 -57.1Q141.6 -53.1 133.1 -53.1Q125.10000000000001 -53.1 121.4 -56.6Q117.7 -60.1 117.7 -66.10000000000001Q117.7 -72.5 122.80000000000001 -78.25Q127.9 -84.0 138.10000000000002 -87.55000000000001Q148.3 -91.10000000000001 163.4 -91.10000000000001Q181.9 -91.10000000000001 190.35000000000002 -84.10000000000001Q198.8 -77.10000000000001 198.8 -64.7V-24.200000000000003Q198.8 -22.700000000000003 199.5 -21.5Q200.2 -20.3 202.10000000000002 -20.3Q203.10000000000002 -20.3 203.8 -20.65Q204.5 -21.0 205.10000000000002 -21.5Q205.60000000000002 -21.8 206.20000000000002 -22.1Q206.8 -22.400000000000002 207.60000000000002 -22.400000000000002Q209.5 -22.400000000000002 210.55 -20.650000000000002Q211.60000000000002 -18.900000000000002 211.60000000000002 -16.6Q211.60000000000002 -12.200000000000001 208.85000000000002 -7.9Q206.10000000000002 -3.6 201.10000000000002 -0.8Q196.10000000000002 2.0 189.2 2.0Q179.8 2.0 173.55 -2.85Q167.3 -7.7 167.3 -15.3ZM114.60000000000001 -20.6Q114.60000000000001 -34.0 125.45000000000002 -41.45Q136.3 -48.900000000000006 155.2 -48.900000000000006Q159.5 -48.900000000000006 163.35 -48.35000000000001Q167.2 -47.800000000000004 169.60000000000002 -46.800000000000004L166.3 -36.1Q164.3 -37.300000000000004 162.60000000000002 -37.75Q160.9 -38.2 158.7 -38.2Q154.4 -38.2 151.85000000000002 -35.35Q149.3 -32.5 149.3 -27.6Q149.3 -22.8 151.8 -20.1Q154.3 -17.400000000000002 158.60000000000002 -17.400000000000002Q161.60000000000002 -17.400000000000002 164.0 -18.650000000000002Q166.4 -19.900000000000002 167.60000000000002 -21.6L169.8 -11.4Q165.9 -5.1000000000000005 158.0 -1.5500000000000003Q150.10000000000002 2.0 140.9 2.0Q128.6 2.0 121.6 -4.300000000000001Q114.60000000000001 -10.600000000000001 114.60000000000001 -20.6Z M218.3 -72.0 215.9 -72.9Q213.2 -74.2 212.5 -76.2Q211.8 -78.2 211.8 -81.0Q211.8 -84.5 214.25 -86.80000000000001Q216.7 -89.10000000000001 220.6 -89.10000000000001H222.9Q224.5 -89.10000000000001 226.05 -90.35000000000001Q227.6 -91.60000000000001 230.1 -95.2L237.3 -105.5Q240.2 -109.30000000000001 243.1 -111.30000000000001Q246.0 -113.30000000000001 249.2 -113.30000000000001Q252.6 -113.30000000000001 254.60000000000002 -111.15Q256.6 -109.0 256.6 -104.60000000000001V-35.2Q256.6 -29.200000000000003 258.6 -26.300000000000004Q260.6 -23.400000000000002 264.9 -23.400000000000002Q267.5 -23.400000000000002 269.35 -24.6Q271.2 -25.8 272.75 -27.3Q274.3 -28.8 275.70000000000005 -30.0Q277.1 -31.200000000000003 278.6 -31.200000000000003Q280.3 -31.200000000000003 281.20000000000005 -29.75Q282.1 -28.3 282.1 -24.700000000000003Q282.1 -17.8 278.0 -11.700000000000001Q273.9 -5.6000000000000005 266.95 -1.8000000000000003Q260.0 2.0 251.3 2.0Q236.5 2.0 229.2 -5.45Q221.9 -12.9 221.9 -29.1V-64.10000000000001Q221.9 -67.3 221.35000000000002 -69.05Q220.8 -70.8 218.3 -72.0ZM244.5 -71.7V-89.10000000000001H275.1Q278.8 -89.10000000000001 280.8 -87.45000000000002Q282.8 -85.80000000000001 282.8 -82.60000000000001Q282.8 -78.0 278.9 -74.85Q275.0 -71.7 266.1 -71.7Z M341.20000000000005 -15.3V-18.0L338.0 -18.3V-69.4Q338.0 -73.60000000000001 336.15 -75.95000000000002Q334.3 -78.30000000000001 330.8 -78.30000000000001Q328.20000000000005 -78.30000000000001 326.35 -76.95000000000002Q324.5 -75.60000000000001 324.5 -73.3V-68.7Q324.5 -61.1 320.0 -57.1Q315.5 -53.1 307.0 -53.1Q299.0 -53.1 295.3 -56.6Q291.6 -60.1 291.6 -66.10000000000001Q291.6 -72.5 296.70000000000005 -78.25Q301.8 -84.0 312.0 -87.55000000000001Q322.20000000000005 -91.10000000000001 337.3 -91.10000000000001Q355.8 -91.10000000000001 364.25 -84.10000000000001Q372.70000000000005 -77.10000000000001 372.70000000000005 -64.7V-24.200000000000003Q372.70000000000005 -22.700000000000003 373.40000000000003 -21.5Q374.1 -20.3 376.0 -20.3Q377.0 -20.3 377.70000000000005 -20.65Q378.40000000000003 -21.0 379.0 -21.5Q379.5 -21.8 380.1 -22.1Q380.70000000000005 -22.400000000000002 381.5 -22.400000000000002Q383.40000000000003 -22.400000000000002 384.45000000000005 -20.650000000000002Q385.5 -18.900000000000002 385.5 -16.6Q385.5 -12.200000000000001 382.75 -7.9Q380.0 -3.6 375.0 -0.8Q370.0 2.0 363.1 2.0Q353.70000000000005 2.0 347.45000000000005 -2.85Q341.20000000000005 -7.7 341.20000000000005 -15.3ZM288.5 -20.6Q288.5 -34.0 299.35 -41.45Q310.20000000000005 -48.900000000000006 329.1 -48.900000000000006Q333.40000000000003 -48.900000000000006 337.25 -48.35000000000001Q341.1 -47.800000000000004 343.5 -46.800000000000004L340.20000000000005 -36.1Q338.20000000000005 -37.300000000000004 336.5 -37.75Q334.8 -38.2 332.6 -38.2Q328.3 -38.2 325.75 -35.35Q323.20000000000005 -32.5 323.20000000000005 -27.6Q323.20000000000005 -22.8 325.70000000000005 -20.1Q328.20000000000005 -17.400000000000002 332.5 -17.400000000000002Q335.5 -17.400000000000002 337.9 -18.650000000000002Q340.3 -19.900000000000002 341.5 -21.6L343.70000000000005 -11.4Q339.8 -5.1000000000000005 331.9 -1.5500000000000003Q324.0 2.0 314.8 2.0Q302.5 2.0 295.5 -4.300000000000001Q288.5 -10.600000000000001 288.5 -20.6Z M433.00000000000006 -83.2V-25.0Q433.00000000000006 -20.1 433.50000000000006 -18.15Q434.00000000000006 -16.2 435.40000000000003 -15.200000000000001L437.00000000000006 -14.100000000000001Q440.1 -11.5 440.1 -7.5Q440.1 0.0 433.20000000000005 0.0H398.1Q394.50000000000006 0.0 392.40000000000003 -2.0Q390.3 -4.0 390.3 -7.5Q390.3 -10.200000000000001 391.35 -11.900000000000002Q392.40000000000003 -13.600000000000001 394.40000000000003 -15.200000000000001L395.90000000000003 -16.1Q397.20000000000005 -16.900000000000002 397.80000000000007 -18.6Q398.40000000000003 -20.3 398.40000000000003 -25.0V-57.5Q398.40000000000003 -61.2 397.65000000000003 -62.75Q396.90000000000003 -64.3 395.1 -65.3L393.50000000000006 -65.8Q391.1 -67.2 390.15000000000003 -68.7Q389.20000000000005 -70.2 389.20000000000005 -72.60000000000001Q389.20000000000005 -75.3 390.80000000000007 -77.25Q392.40000000000003 -79.2 396.40000000000003 -80.80000000000001L413.50000000000006 -87.7Q418.3 -89.60000000000001 421.0 -90.30000000000001Q423.70000000000005 -91.0 426.00000000000006 -91.0Q429.50000000000006 -91.0 431.25000000000006 -88.85Q433.00000000000006 -86.7 433.00000000000006 -83.2ZM430.00000000000006 -57.7 423.70000000000005 -65.3 427.70000000000005 -69.4Q439.1 -81.4 447.65000000000003 -86.25Q456.20000000000005 -91.10000000000001 464.50000000000006 -91.10000000000001Q475.30000000000007 -91.10000000000001 480.4000000000001 -84.75Q485.50000000000006 -78.4 486.70000000000005 -66.9L491.20000000000005 -25.0Q491.70000000000005 -20.400000000000002 492.1 -18.700000000000003Q492.50000000000006 -17.0 493.70000000000005 -16.1L495.20000000000005 -15.200000000000001Q497.1 -13.5 498.25 -11.850000000000001Q499.40000000000003 -10.200000000000001 499.40000000000003 -7.5Q499.40000000000003 -4.0 497.30000000000007 -2.0Q495.20000000000005 0.0 491.70000000000005 0.0H456.30000000000007Q449.30000000000007 0.0 449.30000000000007 -7.5Q449.30000000000007 -11.600000000000001 452.6 -14.100000000000001L454.20000000000005 -15.200000000000001Q455.50000000000006 -16.2 456.25000000000006 -17.950000000000003Q457.00000000000006 -19.700000000000003 456.50000000000006 -24.1L452.90000000000003 -53.5Q452.20000000000005 -59.7 450.15000000000003 -62.75Q448.1 -65.8 443.70000000000005 -65.8Q441.1 -65.8 438.5 -64.55Q435.90000000000003 -63.300000000000004 432.90000000000003 -60.5Z M548.3000000000001 -142.5V-25.0Q548.3000000000001 -20.1 548.75 -18.15Q549.2 -16.2 550.6 -15.200000000000001L552.2 -14.100000000000001Q555.4000000000001 -11.5 555.4000000000001 -7.5Q555.4000000000001 0.0 548.4000000000001 0.0H513.3000000000001Q509.70000000000005 0.0 507.6 -2.0Q505.50000000000006 -4.0 505.50000000000006 -7.5Q505.50000000000006 -10.200000000000001 506.55000000000007 -11.900000000000002Q507.6000000000001 -13.600000000000001 509.70000000000005 -15.200000000000001L511.1000000000001 -16.1Q512.4000000000001 -16.900000000000002 513.0 -18.6Q513.6 -20.3 513.6 -25.0V-116.80000000000001Q513.6 -120.5 512.85 -122.05000000000001Q512.1 -123.60000000000001 510.30000000000007 -124.60000000000001L508.70000000000005 -125.10000000000001Q506.4000000000001 -126.60000000000001 505.4000000000001 -128.1Q504.4000000000001 -129.6 504.4000000000001 -131.9Q504.4000000000001 -134.6 506.0000000000001 -136.55Q507.6000000000001 -138.5 511.70000000000005 -140.20000000000002L528.7 -147.0Q533.5000000000001 -149.0 536.2 -149.7Q538.9000000000001 -150.4 541.3000000000001 -150.4Q544.8000000000001 -150.4 546.5500000000001 -148.2Q548.3000000000001 -146.0 548.3000000000001 -142.5ZM545.2 -57.800000000000004 539.0000000000001 -65.4 542.9000000000001 -69.5Q554.4000000000001 -81.5 562.9000000000001 -86.30000000000001Q571.4000000000001 -91.10000000000001 579.6000000000001 -91.10000000000001Q590.5000000000001 -91.10000000000001 595.6000000000001 -84.65Q600.7 -78.2 602.0000000000001 -66.5L606.5000000000001 -25.0Q607.0000000000001 -20.400000000000002 607.4000000000001 -18.700000000000003Q607.8000000000001 -17.0 609.0000000000001 -16.1L610.4000000000001 -15.200000000000001Q612.3000000000001 -13.5 613.45 -11.850000000000001Q614.6000000000001 -10.200000000000001 614.6000000000001 -7.5Q614.6000000000001 -4.0 612.5500000000002 -2.0Q610.5000000000001 0.0 606.9000000000001 0.0H571.5000000000001Q564.5000000000001 0.0 564.5000000000001 -7.5Q564.5000000000001 -11.600000000000001 567.8000000000001 -14.100000000000001L569.4000000000001 -15.200000000000001Q570.8000000000001 -16.2 571.5 -17.950000000000003Q572.2 -19.700000000000003 571.7 -24.1L568.2 -53.1Q567.4000000000001 -59.5 565.3500000000001 -62.65Q563.3000000000001 -65.8 558.8000000000001 -65.8Q556.3000000000001 -65.8 553.75 -64.6Q551.2 -63.400000000000006 548.2 -60.6Z M663.6000000000001 -83.2V-25.0Q663.6000000000001 -20.400000000000002 664.2 -18.700000000000003Q664.8000000000001 -17.0 666.1000000000001 -16.1L667.6000000000001 -15.200000000000001Q669.5000000000001 -13.700000000000001 670.6000000000001 -11.950000000000001Q671.7000000000002 -10.200000000000001 671.7000000000002 -7.5Q671.7000000000002 -4.0 669.6000000000001 -2.0Q667.5000000000001 0.0 664.0000000000001 0.0H628.7000000000002Q625.0000000000001 0.0 622.95 -2.0Q620.9000000000001 -4.0 620.9000000000001 -7.5Q620.9000000000001 -10.200000000000001 621.95 -11.950000000000001Q623.0000000000001 -13.700000000000001 625.0000000000001 -15.200000000000001L626.5000000000001 -16.1Q627.8000000000001 -17.0 628.4000000000001 -18.700000000000003Q629.0000000000001 -20.400000000000002 629.0000000000001 -25.0V-57.5Q629.0000000000001 -61.2 628.2500000000001 -62.75Q627.5000000000001 -64.3 625.7000000000002 -65.3L624.1000000000001 -65.8Q621.7000000000002 -67.2 620.7500000000001 -68.7Q619.8000000000001 -70.2 619.8000000000001 -72.60000000000001Q619.8000000000001 -75.3 621.4000000000001 -77.25Q623.0000000000001 -79.2 627.0000000000001 -80.80000000000001L644.1000000000001 -87.7Q648.9000000000001 -89.60000000000001 651.6000000000001 -90.30000000000001Q654.3000000000001 -91.0 656.6000000000001 -91.0Q660.1000000000001 -91.0 661.8500000000001 -88.85Q663.6000000000001 -86.7 663.6000000000001 -83.2ZM645.9000000000001 -98.9Q636.5000000000001 -98.9 631.1500000000001 -103.95Q625.8000000000001 -109.0 625.8000000000001 -117.60000000000001Q625.8000000000001 -126.2 631.1500000000001 -131.3Q636.5000000000001 -136.4 645.9000000000001 -136.4Q655.2000000000002 -136.4 660.6000000000001 -131.35000000000002Q666.0000000000001 -126.30000000000001 666.0000000000001 -117.7Q666.0000000000001 -109.0 660.6000000000001 -103.95Q655.2000000000002 -98.9 645.9000000000001 -98.9Z M731.0000000000001 -15.3V-18.0L727.8000000000001 -18.3V-69.4Q727.8000000000001 -73.60000000000001 725.95 -75.95000000000002Q724.1000000000001 -78.30000000000001 720.6000000000001 -78.30000000000001Q718.0000000000001 -78.30000000000001 716.1500000000001 -76.95000000000002Q714.3000000000001 -75.60000000000001 714.3000000000001 -73.3V-68.7Q714.3000000000001 -61.1 709.8000000000001 -57.1Q705.3000000000001 -53.1 696.8000000000001 -53.1Q688.8000000000001 -53.1 685.1000000000001 -56.6Q681.4000000000001 -60.1 681.4000000000001 -66.10000000000001Q681.4000000000001 -72.5 686.5000000000001 -78.25Q691.6000000000001 -84.0 701.8000000000002 -87.55000000000001Q712.0000000000001 -91.10000000000001 727.1000000000001 -91.10000000000001Q745.6000000000001 -91.10000000000001 754.0500000000002 -84.10000000000001Q762.5000000000001 -77.10000000000001 762.5000000000001 -64.7V-24.200000000000003Q762.5000000000001 -22.700000000000003 763.2 -21.5Q763.9000000000001 -20.3 765.8000000000001 -20.3Q766.8000000000001 -20.3 767.5 -20.65Q768.2 -21.0 768.8000000000001 -21.5Q769.3000000000001 -21.8 769.9000000000001 -22.1Q770.5000000000001 -22.400000000000002 771.3000000000001 -22.400000000000002Q773.2 -22.400000000000002 774.25 -20.650000000000002Q775.3000000000001 -18.900000000000002 775.3000000000001 -16.6Q775.3000000000001 -12.200000000000001 772.5500000000001 -7.9Q769.8000000000001 -3.6 764.8000000000001 -0.8Q759.8000000000001 2.0 752.9000000000001 2.0Q743.5000000000001 2.0 737.2500000000001 -2.85Q731.0000000000001 -7.7 731.0000000000001 -15.3ZM678.3000000000001 -20.6Q678.3000000000001 -34.0 689.1500000000001 -41.45Q700.0000000000001 -48.900000000000006 718.9000000000001 -48.900000000000006Q723.2 -48.900000000000006 727.0500000000001 -48.35000000000001Q730.9000000000001 -47.800000000000004 733.3000000000001 -46.800000000000004L730.0000000000001 -36.1Q728.0000000000001 -37.300000000000004 726.3000000000002 -37.75Q724.6000000000001 -38.2 722.4000000000001 -38.2Q718.1000000000001 -38.2 715.5500000000002 -35.35Q713.0000000000001 -32.5 713.0000000000001 -27.6Q713.0000000000001 -22.8 715.5000000000001 -20.1Q718.0000000000001 -17.400000000000002 722.3000000000001 -17.400000000000002Q725.3000000000001 -17.400000000000002 727.7 -18.650000000000002Q730.1000000000001 -19.900000000000002 731.3000000000001 -21.6L733.5000000000001 -11.4Q729.6000000000001 -5.1000000000000005 721.7 -1.5500000000000003Q713.8000000000001 2.0 704.6000000000001 2.0Q692.3000000000001 2.0 685.3000000000001 -4.300000000000001Q678.3000000000001 -10.600000000000001 678.3000000000001 -20.6Z"></path></symbol>
+    <symbol id="b-cuidado" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15.5c2.2 0 3.6-1.2 5.5-1.2h4.2c1 0 1.6.7 1.6 1.4 0 .8-.6 1.4-1.6 1.4H9.8"></path><path d="M14.2 16.3l4.3-2.4c.9-.5 1.9-.2 2.2.6.3.7 0 1.4-.6 1.8L14 20.2c-1.3.8-2.8 1-4.3.6L3 19"></path><path d="M12 10.5c-2.6-1.6-4-3.1-4-4.8C8 4.2 9.1 3 10.5 3c.7 0 1.2.3 1.5.8.3-.5.8-.8 1.5-.8C14.9 3 16 4.2 16 5.7c0 1.7-1.4 3.2-4 4.8z"></path></g></symbol>
+    <symbol id="b-passeio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="5.5" r="2"></circle><path d="M7.4 6.2c3 1 3.3 4.4.6 5.6-2.6 1.2-2.2 4.8.8 5.3l8.7 1.2"></path><path d="M15.5 16.3l2 2.1-2 2.1"></path></g></symbol>
+    <symbol id="b-saude" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><path d="M12 8v8M8 12h8"></path></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
+
+  </defs>
+</svg>
+
+<!-- HEADER -->
+<header class="site-header" id="top">
+  <a href="#inicio" class="logo" aria-label="Patanhia, início">
+    <svg width="100" height="30" role="img" aria-label="patanhia"><use href="#logo-h" width="100%" height="100%"/></svg>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#metodo">Método</a>
+    <a href="#planos">Planos</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#sobre" data-legal="sobre">Sobre</a>
+  </nav>
+  <div style="display:flex;align-items:center;gap:4px">
+    <a class="btn btn-primary header-cta js-wa" href="#" aria-label="Agendar pelo WhatsApp"><span class="glyph"><svg><use href="#i-wa"/></svg></span><span class="label">Agendar</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu"><svg width="22" height="22"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Menu">
+  <a href="#como-funciona">Como funciona</a>
+  <a href="#metodo">Método</a>
+  <a href="#planos">Planos</a>
+  <a href="#duvidas">Dúvidas</a>
+  <a href="#sobre" data-legal="sobre">Sobre</a>
+</nav>
+
+<main id="inicio">
+
+<!-- HERO -->
+<section class="hero" id="hero" aria-labelledby="hero-t">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="afetivo-hero hero-in" style="--d:0ms">Mais que pet, companhia.</p>
+      <h1 id="hero-t">
+        <span class="ln"><span style="--d:120ms">Seu cão cheiroso.</span></span>
+        <span class="ln"><span style="--d:200ms">Buscado em casa.</span></span>
+        <span class="ln"><span style="--d:270ms"><span class="rot" id="rot" aria-hidden="true"><span class="on">Acompanhado por você.</span><span>Atendido sem fila.</span><span>Fotografado no banho.</span><span>Devolvido na sua porta.</span></span><span class="sr-only">Acompanhado por você.</span></span></span>
+      </h1>
+      <p class="hero-sub hero-in" style="--d:420ms">A Patanhia busca o seu cão, dá banho em um de cada vez e devolve na sua porta. Você acompanha cada etapa pelo WhatsApp, de onde estiver.</p>
+      <div class="hero-ctas hero-in" style="--d:500ms">
+        <a class="btn btn-light js-wa" href="#"><span class="glyph"><svg><use href="#i-wa"/></svg></span>Agendar no WhatsApp</a>
+        <a class="btn btn-ghost-light" href="#como-funciona">Ver como funciona</a>
+      </div>
+      <p class="hero-note hero-in" style="--d:560ms">Banho marcado, sofá liberado. Mais de 2.400 banhos em Duque de Caxias.</p>
+    </div>
+
+    <div class="preview" role="img" aria-label="Exemplo do acompanhamento ao vivo: o banho do Thor, com quatro atualizações e a foto dele secando">
+      <div class="app" aria-hidden="true">
+        <div class="app-bar">
+          <div class="app-who"><img src="assets/img/thor.webp" alt=""><div><b>Banho do Thor</b><span>Sábado, 28/11, com a Paula</span></div></div>
+          <span class="live"><i></i>Ao vivo</span>
+          <div class="app-actions"><span class="count">4 atualizações</span><span class="fake-btn">Receber em casa</span></div>
+        </div>
+        <div class="app-body">
+          <ol class="timeline">
+            <li class="done"><span class="dot"><svg><use href="#i-check"/></svg></span><div><time>08:31</time><b>Buscado na sua porta</b></div></li>
+            <li class="done"><span class="dot"><svg><use href="#i-check"/></svg></span><div><time>08:52</time><b>Chegou e já foi atendido</b></div></li>
+            <li class="done"><span class="dot"><svg><use href="#i-check"/></svg></span><div><time>09:10</time><b>Banho com shampoo hipoalergênico</b></div></li>
+            <li class="now"><span class="dot"></span><div><time>09:40</time><b>Secando com calma</b></div></li>
+            <li class="next"><span class="dot"></span><div><time>10:05</time><b>A caminho de casa</b></div></li>
+          </ol>
+          <div class="shot">
+            <img src="assets/img/banho-thor-secando.webp" alt="" width="936" height="600">
+            <span class="cap"><time>09:40</time>Secando com calma, já quase pronto</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- A CENA -->
+<section class="section scene" aria-labelledby="cena-t">
+  <div class="wrap">
+    <h2 id="cena-t" class="scene-lead">Sábado de manhã. Você pega a coleira e ele já entende: corre para debaixo da cama.</h2>
+    <div class="lines">
+      <p>Depois vem o trânsito, a fila e o <strong>"pode deixar aí que a gente avisa"</strong>. Você vai embora com um aperto no peito.</p>
+      <p>Ele passa horas numa baia ouvindo secador e latido. Volta cheiroso, mas tremendo e grudado em você.</p>
+      <p>E fica a pergunta que ninguém responde: <strong>será que ele foi bem tratado?</strong></p>
+    </div>
+    <div class="verdict">
+      <h2>O problema não é você, nem o seu pet. É o modelo.</h2>
+      <p>O pet shop tradicional foi pensado para atender muitos animais ao mesmo tempo. O seu pet só precisa de alguém cuidando dele, e de mais ninguém na fila.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SINAIS -->
+<section class="section signs" aria-labelledby="sinais-t">
+  <div class="wrap signs-grid">
+    <div class="signs-head">
+      <h2 id="sinais-t">O pet não fala. <span class="quiet">Mas avisa.</span></h2>
+      <p>Se você reconhece algum destes sinais, o banho está custando mais para ele do que deveria.</p>
+    </div>
+    <div>
+      <ul class="sign-list">
+        <li><span class="ic"><svg><use href="#i-hide"/></svg></span><div><h4>Some quando vê a coleira</h4><p>Ele associa o caminho ao estresse que vem depois, não ao banho em si.</p></div></li>
+        <li><span class="ic"><svg><use href="#i-shake"/></svg></span><div><h4>Volta tremendo ou ofegante</h4><p>Horas de espera num lugar barulhento cansam mais do que a água e o secador.</p></div></li>
+        <li><span class="ic"><svg><use href="#i-scratch"/></svg></span><div><h4>Se coça mais nos dias seguintes</h4><p>Produto inadequado ou enxágue apressado deixam resíduo na pele.</p></div></li>
+        <li><span class="ic"><svg><use href="#i-clock"/></svg></span><div><h4>Você vive adiando o próximo banho</h4><p>Quando o processo cansa os dois, o cuidado sempre fica para depois.</p></div></li>
+      </ul>
+      <div class="signs-foot">
+        <p>Nenhum desses sinais quer dizer que ele não gosta de banho. Quer dizer que precisa de outro jeito de ser cuidado.</p>
+        <a href="#como-funciona" class="text-link">Ver como funciona</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="section how" id="como-funciona" aria-labelledby="como-t">
+  <div class="wrap how-grid">
+    <div>
+      <div class="how-head">
+        <h2 id="como-t">Agora imagina o próximo banho assim.</h2>
+        <p>Cinco momentos, do agendamento até ele voltar para o seu colo. Você não sai de casa em nenhum deles.</p>
+      </div>
+      <div class="steps" id="steps">
+        <span class="rail" aria-hidden="true"><i id="rail"></i></span>
+        <ol class="step-list">
+        <li class="step" data-step="0"><span class="n">1</span><h3>Você chama no WhatsApp</h3><p>Escolhe o dia e o horário. Em dois minutos está agendado, sem cadastro e sem taxa.</p></li>
+        <li class="step" data-step="1"><span class="n">2</span><h3>A gente busca na sua porta</h3><p>Carro climatizado, caixa higienizada e só ele lá dentro. Pode deixar com o porteiro, se preferir.</p></li>
+        <li class="step" data-step="2"><span class="n">3</span><h3>Chegou, foi atendido</h3><p>Um pet por vez. Nada de baia, de fila ou de latido de outros bichos.</p></li>
+        <li class="step" data-step="3"><span class="n">4</span><h3>Você vê tudo pelo celular</h3><p>Foto na chegada, vídeo no banho e o resultado antes da saída.</p></li>
+        <li class="step" data-step="4"><span class="n">5</span><h3>Ele volta calmo e cheiroso</h3><p>Entregue na sua porta, com um recado contando como foi o dia dele.</p></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="phone-col">
+      <div class="phone-sticky">
+        <div class="phone" role="img" aria-label="Conversa de exemplo no WhatsApp acompanhando o banho da Mel">
+          <div class="screen">
+            <div class="chat-top"><span class="av"><img src="assets/img/avatar-patanhia.png" alt=""></span><div><b>Patanhia</b><span>online</span></div></div>
+            <div class="chat-view" id="chatView">
+              <div class="chat" id="chat">
+                <span class="day">Sábado</span>
+                <div class="msg me" data-s="0">Oi! Quero um banho para a Mel no sábado de manhã<small>07:58</small></div>
+                <div class="msg" data-s="0">Fechado: sábado, 8h30. A gente busca aí 💚<small>07:59</small></div>
+                <div class="msg" data-s="1">Bom dia, Mariana! Chegamos na sua porta 🚗<small>08:31</small></div>
+                <div class="msg me" data-s="1">Ela já tá aqui toda animada<small>08:31</small></div>
+                <div class="msg" data-s="2">A Mel chegou e já está na banheira. Sem fila, bem calminha 🛁<small>08:52</small></div>
+                <div class="msg" data-s="3">
+                  <div class="pic"><img src="assets/img/mel-secando.webp" alt="A Mel secando depois do banho" width="440" height="264" style="display:block;width:100%;height:auto"></div>
+                  Secando com calma ✨<small>09:40</small>
+                </div>
+                <div class="msg me" data-s="3">Que coisa mais linda 😍<small>09:41</small></div>
+                <div class="msg" data-s="4">Pronta e cheirosa! Saindo para entregar<small>10:05</small></div>
+                <div class="msg me" data-s="4">Vocês são demais 🥹<small>10:06</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MÉTODO -->
+<section class="section method" id="metodo" aria-labelledby="metodo-t">
+  <div class="wrap">
+    <div class="method-head">
+      <h2 id="metodo-t">O estresse do banho <span class="quiet">quase nunca vem da água.</span></h2>
+      <p>Vem de tudo o que acontece antes e depois. O Método Um Pet Por Vez redesenha cada etapa pensando em quem não pode reclamar.</p>
+    </div>
+
+    <div class="seg" id="seg">
+      <div class="seg-list" role="tablist" aria-label="Etapas do método">
+        <button role="tab" aria-selected="true" data-i="0">Transporte</button>
+        <button role="tab" aria-selected="false" data-i="1">Ambiente</button>
+        <button role="tab" aria-selected="false" data-i="2">Espera</button>
+        <button role="tab" aria-selected="false" data-i="3">Profissional</button>
+        <button role="tab" aria-selected="false" data-i="4">Retorno</button>
+      </div>
+      <div class="seg-list active-copy" aria-hidden="true">
+        <button tabindex="-1">Transporte</button><button tabindex="-1">Ambiente</button><button tabindex="-1">Espera</button><button tabindex="-1">Profissional</button><button tabindex="-1">Retorno</button>
+      </div>
+    </div>
+
+    <div class="compare" role="tabpanel" aria-live="polite">
+      <div class="old"><span class="lbl"><svg><use href="#i-x"/></svg>No pet shop tradicional</span><div class="swap" id="oldBox"><h3>Uber, caixa de transporte e trânsito</h3><p>Você perde a manhã e ele chega já estressado. O banho começa no pior momento.</p></div></div>
+      <div class="new"><span class="lbl"><svg><use href="#i-check"/></svg>Na Patanhia</span><div class="swap" id="newBox"><h3>Buscamos e devolvemos na sua porta</h3><p>Carro climatizado, só com ele dentro. Você não precisa sair de casa.</p></div></div>
+    </div>
+
+    <div class="method-note">
+      <svg><use href="#i-info"/></svg>
+      <p>O banho em si leva cerca de uma hora. O que muda tudo é o que acontece em volta: <strong>nenhum pet espera, nenhum pet divide espaço e você vê tudo em tempo real.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE MUDA -->
+<section class="section changes" aria-labelledby="muda-t">
+  <div class="wrap">
+    <div class="changes-panel">
+      <svg class="ill ill-cafune" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+<g fill="none" stroke="#3F4828" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 118 258 C 116 210 120 160 142 134 C 160 112 196 106 222 118 C 236 124 246 134 262 136 C 282 138 300 140 306 152 C 310 162 300 170 288 170 C 270 172 258 174 250 184 C 240 198 222 214 214 258"></path>
+<path d="M 172 116 C 150 132 146 176 160 192 C 170 202 186 192 186 176 C 186 156 180 134 190 116"></path>
+<path d="M 228 144 Q 236 150 244 144"></path>
+<path d="M 300 152 L 300 152"></path>
+<path d="M 14 30 C 64 50 112 70 150 88 C 166 95 184 94 200 98 C 216 102 228 110 226 122 C 224 130 212 128 208 120"></path>
+<path d="M 186 102 C 198 108 206 116 204 126"></path>
+<path d="M 4 84 C 46 92 92 104 128 122 C 138 127 146 124 154 118"></path>
+</g></svg>
+      <h2 id="muda-t">O que muda na casa. <span class="quiet">Para ele e para você.</span></h2>
+      <div class="two">
+        <div>
+          <h3><svg><use href="#b-cuidado"/></svg>Para ele</h3>
+          <ul class="ticks">
+            <li><svg><use href="#i-check"/></svg>Banho sem pressa, com produtos escolhidos para a pele e a pelagem dele.</li>
+            <li><svg><use href="#i-check"/></svg>Nenhuma hora em baia esperando ao lado de outros animais.</li>
+            <li><svg><use href="#i-check"/></svg>Sempre o mesmo profissional, que já conhece o jeitinho dele.</li>
+            <li><svg><use href="#i-check"/></svg>Volta calmo e, com o tempo, para de fugir da coleira.</li>
+          </ul>
+        </div>
+        <div>
+          <h3><svg><use href="#b-passeio"/></svg>Para você</h3>
+          <ul class="ticks">
+            <li><svg><use href="#i-check"/></svg>O sábado de volta: sem trânsito, sem fila, sem espera.</li>
+            <li><svg><use href="#i-check"/></svg>Tranquilidade de ver cada etapa pelo WhatsApp.</li>
+            <li><svg><use href="#i-check"/></svg>Os banhos do mês já agendados, sem precisar lembrar.</li>
+            <li><svg><use href="#i-check"/></svg>Casa cheirosa e pet pronto para o colo, sem culpa.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROVA -->
+<section class="section proof-sec" aria-labelledby="prova-t">
+  <div class="wrap">
+    <div class="proof-head">
+      <h2 id="prova-t">Quem experimentou não volta para a fila.</h2>
+      <p class="rating"><span class="stars" aria-label="Nota 4,9 de 5"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>Nota 4,9 no Google, em 312 avaliações. Já são mais de 2.400 banhos em Duque de Caxias, e 96% dos clientes renovam o plano todo mês.</p>
+    </div>
+
+    <div class="ba-wrap">
+      <div class="ba" id="ba" tabindex="0" role="slider" aria-label="Comparar antes e depois do banho" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <img class="before" src="assets/img/mel-antes.webp" alt="Mel antes do banho, com o pelo sujo de terra" width="880" height="1100" decoding="async">
+        <img class="after" src="assets/img/mel-depois.webp" alt="Mel depois do banho, com o pelo limpo e escovado" width="880" height="1100" decoding="async">
+        <span class="tag l">Antes</span><span class="tag r">Depois</span>
+        <div class="handle" id="baHandle"><span class="knob"><svg><use href="#i-arrows"/></svg></span></div>
+      </div>
+
+      <div class="pets">
+        <h3 id="petName">Mel, shih-tzu</h3>
+        <p id="petServ">Banho e tosa higiênica. Chegou depois de um passeio no parque e voltou para casa assim.</p>
+        <div class="pet-pick" role="group" aria-label="Escolher pet">
+          <button aria-pressed="true" data-pet="mel"><img src="assets/img/mel-thumb.webp" alt=""><span><b>Mel</b><span>Shih-tzu, 4 anos</span></span></button>
+          <button aria-pressed="false" data-pet="thor"><img src="assets/img/thor.webp" alt=""><span><b>Thor</b><span>Golden, 6 anos</span></span></button>
+          <button aria-pressed="false" data-pet="luna"><img src="assets/img/luna-thumb.webp" alt=""><span><b>Luna</b><span>Vira-lata, 3 anos</span></span></button>
+        </div>
+        <p class="hint"><svg><use href="#i-arrows"/></svg>Arraste a linha sobre a foto para comparar.</p>
+      </div>
+    </div>
+
+    <div class="quotes">
+      <figure class="quote">
+        <img class="avatar" src="assets/img/mariana-souza.webp" alt="Mariana Souza" width="192" height="192" loading="lazy" decoding="async">
+        <div class="body">
+          <blockquote data-placeholder>Espaço para o depoimento real da Mariana, com as palavras dela.</blockquote>
+          <figcaption class="who"><b>Mariana Souza</b><span>Tutora da Mel, Jardim 25 de Agosto</span></figcaption>
+        </div>
+      </figure>
+      <figure class="quote">
+        <img class="avatar" src="assets/img/rafael-andrade.webp" alt="Rafael Andrade" width="192" height="192" loading="lazy" decoding="async">
+        <div class="body">
+          <blockquote data-placeholder>Espaço para o depoimento real do Rafael, com as palavras dele.</blockquote>
+          <figcaption class="who"><b>Rafael Andrade</b><span>Tutor do Thor, Centro</span></figcaption>
+        </div>
+      </figure>
+      <figure class="quote">
+        <img class="avatar" src="assets/img/camila-lopes.webp" alt="Camila Lopes" width="192" height="192" loading="lazy" decoding="async">
+        <div class="body">
+          <blockquote data-placeholder>Espaço para o depoimento real da Camila, com as palavras dela.</blockquote>
+          <figcaption class="who"><b>Camila Lopes</b><span>Tutora da Luna, Vila São Luiz</span></figcaption>
+        </div>
+      </figure>
+    </div>
+    <p class="fine">Depoimentos publicados com autorização dos tutores. O resultado varia conforme a pelagem e o temperamento de cada pet.</p>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="section offer" id="planos" aria-labelledby="oferta-t">
+  <div class="wrap">
+    <div class="offer-head">
+      <h2 id="oferta-t">A partir de R$&nbsp;99,90 por mês.</h2>
+      <p>Planos mensais, sem fidelidade. O leva e traz, as fotos e o profissional fixo vêm incluídos em todos.</p>
+    </div>
+    <div class="offer-grid">
+      <div class="receipt">
+        <h3>Se fosse avulso</h3>
+        <p>Tudo o que vem no plano Completo, pago separado, num mês.</p>
+        <table>
+          <tr><td>4 banhos completos</td><td>R$ 160,00</td></tr>
+          <tr><td>Leva e traz, 8 trajetos</td><td>R$ 96,00</td></tr>
+          <tr><td>Hidratação de pelagem</td><td>R$ 30,00</td></tr>
+          <tr><td>Tosa higiênica</td><td>R$ 25,00</td></tr>
+          <tr><td>Unhas e limpeza de ouvidos</td><td>R$ 20,00</td></tr>
+          <tr><td>Escovação de dentes</td><td>R$ 15,00</td></tr>
+          <tr><td>Fotos e vídeos em tempo real</td><td class="inc">incluso</td></tr>
+          <tr><td>Profissional fixo</td><td class="inc">incluso</td></tr>
+          <tr class="sum"><td>Total</td><td>R$ 346,00</td></tr>
+        </table>
+        <div class="you"><strong>No Completo você paga R$ 189,90.</strong> São R$ 156,10 a menos por mês, e o sábado de volta.</div>
+      </div>
+
+      <div>
+        <div class="plans">
+          <article class="plan">
+            <span class="name">Essencial</span>
+            <div class="price">R$ 99,90<small>/mês</small></div>
+            <div class="per">2 banhos por mês, com leva e traz</div>
+            <ul>
+              <li><svg><use href="#i-check"/></svg>2 banhos completos</li>
+              <li><svg><use href="#i-check"/></svg>Leva e traz incluso</li>
+              <li><svg><use href="#i-check"/></svg>Unhas e limpeza de ouvidos</li>
+              <li><svg><use href="#i-check"/></svg>Fotos e vídeos pelo WhatsApp</li>
+              <li><svg><use href="#i-check"/></svg>Um pet por vez, sem espera</li>
+            </ul>
+            <p class="for">Para pets de pelo curto ou que já têm rotina de cuidados.</p>
+            <a class="btn btn-quiet btn-wa js-wa" data-msg="Olá! Quero assinar o plano Essencial." href="#"><span class="glyph"><svg><use href="#i-wa"/></svg></span>Assinar o Essencial</a>
+          </article>
+          <article class="plan dark">
+            <span class="badge">Mais escolhido</span>
+            <span class="name">Completo</span>
+            <div class="price">R$ 189,90<small>/mês</small></div>
+            <div class="per">4 banhos por mês, com leva e traz</div>
+            <ul>
+              <li><svg><use href="#i-check"/></svg>Tudo do Essencial</li>
+              <li><svg><use href="#i-check"/></svg>4 banhos completos</li>
+              <li><svg><use href="#i-check"/></svg>Hidratação de pelagem</li>
+              <li><svg><use href="#i-check"/></svg>Tosa higiênica mensal</li>
+              <li><svg><use href="#i-check"/></svg>Escovação e horário prioritário</li>
+            </ul>
+            <p class="for">Para pelo longo, ou para quem dorme na cama com você.</p>
+            <a class="btn btn-light js-wa" data-msg="Olá! Quero assinar o plano Completo." href="#"><span class="glyph"><svg><use href="#i-wa"/></svg></span>Assinar o Completo</a>
+          </article>
+        </div>
+        <div class="terms">
+          <div><svg><use href="#i-cal"/></svg><span><strong>Sem fidelidade.</strong> Cancele quando quiser pelo WhatsApp, sem multa.</span></div>
+          <div><svg><use href="#i-pix"/></svg><span><strong>Pix, cartão ou débito recorrente.</strong> Você escolhe na hora de assinar.</span></div>
+          <div><svg><use href="#i-wa"/></svg><span>Em dúvida entre os dois? <a class="text-link js-wa" href="#">Fale com a gente</a> e indicamos o plano certo para o seu pet.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="guarantee" aria-labelledby="garantia-t">
+  <div class="wrap">
+    <div class="g-band">
+      <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="Selo Garantia Banho Satisfeito">
+        <defs><path id="ring" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs>
+        <circle cx="100" cy="100" r="96" fill="#E7D7BF"/>
+        <text font-family="Alegreya Sans, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#3F4828"><textPath href="#ring">GARANTIA BANHO SATISFEITO • PATANHIA •</textPath></text>
+        <circle cx="100" cy="100" r="50" fill="#5E6B3C"/>
+        <use href="#b-cuidado" x="76" y="76" width="48" height="48" style="color:#F4EADB"/>
+      </svg>
+      <div>
+        <h2 id="garantia-t">Você só paga pelo cuidado que deixou vocês dois felizes.</h2>
+        <ul class="ticks">
+          <li><svg><use href="#i-check"/></svg>Não gostou do primeiro banho? Devolvemos 100% do valor, sem perguntas.</li>
+          <li><svg><use href="#i-check"/></svg>Algum detalhe não ficou como você queria? Refazemos em até 48 horas, com leva e traz, sem custo.</li>
+        </ul>
+        <p class="sign-off">O risco fica com a gente. A tranquilidade fica com você.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq" id="duvidas" aria-labelledby="faq-t">
+  <div class="wrap faq-grid">
+    <div>
+      <h2 id="faq-t">Perguntas que todo tutor faz.</h2>
+      <div class="qas" id="qas">
+        <div class="qa" data-open="true"><button aria-expanded="true" aria-controls="a1" id="q1">E se o meu pet for bravo ou muito medroso?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p>É para ele que o método foi criado. Sem outros animais por perto e sem espera, a maioria dos pets fica bem mais calma. O primeiro banho é de adaptação e, se precisar, dividimos o cuidado em etapas.</p></div></div></div>
+        <div class="qa" data-open="false"><button aria-expanded="false" aria-controls="a2" id="q2">Preciso estar em casa para entregar e receber?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a2" role="region" aria-labelledby="q2"><div><p>Não. Pode deixar com o porteiro, um vizinho ou alguém da família. Você recebe um aviso no WhatsApp na saída e na chegada.</p></div></div></div>
+        <div class="qa" data-open="false"><button aria-expanded="false" aria-controls="a3" id="q3">Quais produtos vocês usam?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a3" role="region" aria-labelledby="q3"><div><p>Linha hipoalergênica e sem parabenos, com opções para pele sensível, filhotes e pelo longo. Se o veterinário indicou um produto específico, é só mandar que usamos o seu.</p></div></div></div>
+        <div class="qa" data-open="false"><button aria-expanded="false" aria-controls="a4" id="q4">Vocês atendem gatos?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a4" role="region" aria-labelledby="q4"><div><p>Sim. Gatos têm horários exclusivos, sem nenhum cachorro no ambiente.</p></div></div></div>
+        <div class="qa" data-open="false"><button aria-expanded="false" aria-controls="a5" id="q5">Posso cancelar o plano quando quiser?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a5" role="region" aria-labelledby="q5"><div><p>Pode. Não existe fidelidade nem multa. Basta avisar pelo WhatsApp antes da próxima cobrança.</p></div></div></div>
+        <div class="qa" data-open="false"><button aria-expanded="false" aria-controls="a6" id="q6">E se eu precisar remarcar?<span class="pm" aria-hidden="true"></span></button><div class="ans" id="a6" role="region" aria-labelledby="q6"><div><p>Remarcações com até 24 horas de antecedência são gratuitas e feitas direto pelo WhatsApp.</p></div></div></div>
+      </div>
+    </div>
+
+    <aside class="ask" aria-label="Chamar no WhatsApp">
+      <div class="chat-top"><span class="av"><img src="assets/img/avatar-patanhia.png" alt=""></span><div><b>Patanhia</b><span>Respondemos em até 15 minutos</span></div></div>
+      <div class="body"><div class="msg">Oi. Me conta o nome do seu cão que eu já te mando os horários livres desta semana.</div></div>
+      <form id="askForm">
+        <label for="petInput">Nome do seu pet</label>
+        <input id="petInput" type="text" placeholder="Por exemplo, Thor" autocomplete="off">
+        <button class="btn btn-primary" type="submit"><span class="glyph"><svg><use href="#i-wa"/></svg></span>Ver horários no WhatsApp</button>
+      <p class="consent-note">Você só envia o nome do pet, pelo seu WhatsApp. Veja a <a href="#privacidade" data-legal="privacidade">política de privacidade</a>.</p>
+      </form>
+    </aside>
+  </div>
+</section>
+
+<!-- AGENDA -->
+<section class="section agenda" id="agenda" aria-labelledby="agenda-t" style="padding-top:0">
+  <div class="wrap agenda-grid">
+    <div>
+      <h2 id="agenda-t">Por que a agenda é limitada.</h2>
+      <p>Cada profissional atende no máximo seis pets por dia. É isso que garante que ninguém espera e ninguém é atendido com pressa.</p>
+      <p>Por isso abrimos poucas vagas por mês e só atendemos os bairros ao lado, para que o seu pet passe o mínimo de tempo no carro.</p>
+      <div class="meter" id="meter">
+        <div class="row"><span>Horários de dezembro já reservados</span><b>31 de 40</b></div>
+        <div class="bar" role="img" aria-label="31 de 40 horários reservados"><i></i></div>
+      </div>
+    </div>
+    <div class="hoods">
+      <h4><svg><use href="#i-pin"/></svg>Bairros atendidos em Duque de Caxias</h4>
+      <div class="chips">
+        <span>Centro</span><span>Jardim 25 de Agosto</span><span>Vila São Luiz</span><span>Parque Duque</span><span>Gramacho</span><span>Jardim Primavera</span><span>Olavo Bilac</span><span>Bar dos Cavaleiros</span><span>Parque Lafaiete</span><span>Centenário</span><span>Saracuruna</span><span>Pilar</span>
+      </div>
+      <p>Mora perto e não achou o seu bairro? Chama a gente, às vezes dá para encaixar.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <form class="plaque" id="book" aria-label="Escolher dia e período do banho">
+      <fieldset>
+        <legend>Dia</legend>
+        <div class="chips-row" id="days">
+          <label class="pick"><input type="radio" name="dia" value="segunda-feira (30/11)" checked><span>Seg<small>30/11</small></span></label>
+          <label class="pick"><input type="radio" name="dia" value="terça-feira (01/12)"><span>Ter<small>01/12</small></span></label>
+          <label class="pick"><input type="radio" name="dia" value="quarta-feira (02/12)"><span>Qua<small>02/12</small></span></label>
+          <label class="pick"><input type="radio" name="dia" value="quinta-feira (03/12)"><span>Qui<small>03/12</small></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="period">
+        <legend>Período</legend>
+        <div class="chips-row">
+          <label class="pick"><input type="radio" name="periodo" value="manhã" checked><span>Manhã<small>8h às 12h</small></span></label>
+          <label class="pick"><input type="radio" name="periodo" value="tarde"><span>Tarde<small>13h às 18h</small></span></label>
+        </div>
+      </fieldset>
+      <button class="btn btn-primary" type="submit"><span class="glyph"><svg><use href="#i-wa"/></svg></span>Agendar no WhatsApp</button>
+      <p class="consent-note">Ao agendar, você concorda com os <a href="#termos" data-legal="termos">termos do serviço</a>. Usamos seus dados só para agendar e atender, como explica a <a href="#privacidade" data-legal="privacidade">política de privacidade</a>.</p>
+      <p class="avail"><span><b>9 horários livres</b> em dezembro</span><span>Confirmação em até 15 minutos</span><span>Nota 4,9 no Google, em 312 avaliações</span></p>
+    </form>
+  </div>
+</section>
+
+<!-- FORMULÁRIO DE AGENDAMENTO -->
+<section class="section contato" id="contato" aria-labelledby="contato-t" style="padding-top:0">
+  <div class="wrap contato-grid">
+    <div class="contato-copy">
+      <h2 id="contato-t">Conte sobre o seu cão. A gente cuida do resto.</h2>
+      <p>Preencha em um minuto. Abrimos o seu WhatsApp com a mensagem pronta, e você só toca em enviar.</p>
+      <ol class="steps-mini">
+        <li>Você preenche os dados do seu cão.</li>
+        <li>O WhatsApp abre com tudo já escrito.</li>
+        <li>Confirmamos dia e hora da busca em até 15 minutos.</li>
+      </ol>
+    </div>
+    <form class="cform" id="cform" aria-label="Pedir um horário pelo WhatsApp">
+      <div class="f">
+        <label for="c-nome">Seu nome</label>
+        <input id="c-nome" name="nome" type="text" autocomplete="name" required maxlength="60" placeholder="Como podemos te chamar">
+      </div>
+      <div class="f">
+        <label for="c-pet">Nome do cão</label>
+        <input id="c-pet" name="pet" type="text" autocomplete="off" required maxlength="40" placeholder="Por exemplo, Thor">
+      </div>
+      <fieldset class="f full" data-group="porte">
+        <legend>Porte</legend>
+        <div class="chips-row">
+          <label class="pick"><input type="radio" name="porte" value="pequeno"><span>Pequeno<small>até 10 kg</small></span></label>
+          <label class="pick"><input type="radio" name="porte" value="médio"><span>Médio<small>10 a 25 kg</small></span></label>
+          <label class="pick"><input type="radio" name="porte" value="grande"><span>Grande<small>mais de 25 kg</small></span></label>
+        </div>
+        <p class="err" role="alert" hidden>Escolha o porte do seu cão.</p>
+      </fieldset>
+      <div class="f">
+        <label for="c-raca">Raça <span class="opt">(se souber)</span></label>
+        <input id="c-raca" name="raca" type="text" autocomplete="off" maxlength="40" placeholder="Sem raça definida também vale">
+      </div>
+      <div class="f">
+        <label for="c-bairro">Bairro</label>
+        <input id="c-bairro" name="bairro" type="text" list="c-bairros" autocomplete="off" required maxlength="60" placeholder="Onde a gente busca">
+        <datalist id="c-bairros"><option value="Centro"><option value="Jardim 25 de Agosto"><option value="Vila São Luiz"><option value="Parque Duque"><option value="Gramacho"><option value="Jardim Primavera"><option value="Olavo Bilac"><option value="Bar dos Cavaleiros"><option value="Parque Lafaiete"><option value="Centenário"><option value="Saracuruna"><option value="Pilar"></datalist>
+      </div>
+      <div class="f full">
+        <label for="c-servico">O que você procura</label>
+        <select id="c-servico" name="servico" required>
+          <option value="" disabled selected>Escolha uma opção</option>
+          <option>Banho com leva e traz</option>
+          <option>Banho e tosa higiênica</option>
+          <option>Hidratação de pelagem</option>
+          <option>Plano Essencial (R$ 99,90 por mês)</option>
+          <option>Plano Completo (R$ 189,90 por mês)</option>
+          <option>Ainda não sei, quero uma indicação</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="c-dia">Melhor dia</label>
+        <select id="c-dia" name="dia"><option value="">Ainda não sei</option></select>
+      </div>
+      <fieldset class="f" data-group="periodo">
+        <legend>Período</legend>
+        <div class="chips-row">
+          <label class="pick"><input type="radio" name="periodo" value="manhã"><span>Manhã</span></label>
+          <label class="pick"><input type="radio" name="periodo" value="tarde"><span>Tarde</span></label>
+          <label class="pick"><input type="radio" name="periodo" value="tanto faz" checked><span>Tanto faz</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="f full" data-group="vacinas">
+        <legend>As vacinas dele estão em dia?</legend>
+        <div class="chips-row">
+          <label class="pick"><input type="radio" name="vacinas" value="sim"><span>Sim</span></label>
+          <label class="pick"><input type="radio" name="vacinas" value="preciso conferir"><span>Preciso conferir</span></label>
+          <label class="pick"><input type="radio" name="vacinas" value="ainda não"><span>Ainda não</span></label>
+        </div>
+        <p class="hint">Atendemos cães com vacina múltipla e antirrábica em dia. Veja os <a href="#termos" data-legal="termos">termos do serviço</a>.</p>
+        <p class="err" role="alert" hidden>Conte se as vacinas estão em dia.</p>
+      </fieldset>
+      <div class="f full">
+        <label for="c-obs">Algo que a gente deva saber <span class="opt">(opcional)</span></label>
+        <textarea id="c-obs" name="obs" rows="3" maxlength="400" placeholder="Alergias, medo de barulho, nós no pelo, cuidado com alguma parte do corpo"></textarea>
+      </div>
+      <button class="btn btn-primary full" type="submit"><span class="glyph"><svg><use href="#i-wa"/></svg></span>Enviar pelo WhatsApp</button>
+      <p class="consent-note full">Usamos seus dados só para agendar e atender, como explica a <a href="#privacidade" data-legal="privacidade">política de privacidade</a>. Nada é enviado até você tocar em enviar no WhatsApp.</p>
+      <div class="cform-ok full" id="cform-ok" role="status" hidden>
+        <strong>Abrimos o seu WhatsApp.</strong> A mensagem já está escrita, é só enviar. <a class="text-link" id="cform-link" href="#" target="_blank" rel="noopener">Não abriu? Toque aqui.</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section class="final" aria-labelledby="final-t">
+  <div class="wrap">
+    <div class="final-panel">
+      <svg class="ill ill-espiando" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 40 320 150">
+<g fill="none" stroke="#3F4828" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 16 172 L 98 172 C 84 150 80 110 98 90 C 108 80 122 84 126 96 C 136 66 184 66 194 96 C 198 84 212 80 222 90 C 240 110 236 150 222 172 L 304 172"></path>
+<path d="M 126 96 C 124 116 118 134 108 146"></path>
+<path d="M 194 96 C 196 116 202 134 212 146"></path>
+<path d="M 160 142 L 160 151 C 157 158 148 159 144 152 M 160 151 C 163 158 172 159 176 152"></path>
+<path d="M 153 138 C 156 144 164 144 167 138 C 164 134 156 134 153 138 Z" fill="#3F4828"></path>
+<circle cx="142" cy="122" r="3.2" fill="#3F4828" stroke="none"></circle>
+<circle cx="178" cy="122" r="3.2" fill="#3F4828" stroke="none"></circle>
+</g></svg>
+      <h2 id="final-t">Você não precisa escolher entre a correria e quem te espera na porta.</h2>
+      <p>O próximo banho pode ser diferente: ele em boas mãos, você em paz, e os dois juntos no fim do dia com aquele cheirinho de pet limpo.</p>
+      <div class="ctas">
+        <a class="btn btn-light js-wa" href="#"><span class="glyph"><svg><use href="#i-wa"/></svg></span>Agendar no WhatsApp</a>
+        <a class="btn btn-ghost-light" href="#planos">Rever os planos</a>
+      </div>
+      <p class="ps"><b>P.S.</b> Restam 9 horários para novos clientes em dezembro. Se a garantia não te convencer no primeiro banho, você recebe o valor de volta.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#inicio" class="logo" aria-label="Patanhia, início"><img class="assinatura" src="assets/img/logo-assinatura.svg" alt="patanhia, onde patas encontram companhia"></a>
+        <p>Banho e tosa com leva e traz em Duque de Caxias. Um cão por vez, com calma e sem espera.</p>
+        <div class="socials">
+          <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-insta"/></svg></a>
+          <a class="js-wa" href="#" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+        </div>
+      </div>
+      <div><h5>Serviços</h5><ul><li><a href="#como-funciona">Banho com leva e traz</a></li><li><a href="#planos">Tosa higiênica</a></li><li><a href="#planos">Hidratação</a></li><li><a href="#planos">Planos mensais</a></li></ul></div>
+      <div><h5>Contato</h5><ul><li><a class="js-wa" href="#">(21) 96664-5489</a></li><li><a href="mailto:contato@patanhia.com.br">contato@patanhia.com.br</a></li><li><a href="#contato">Formulário de agendamento</a></li><li>Segunda a sábado, 8h às 18h</li></ul></div>
+      <div><h5>Empresa</h5><ul><li><a href="#sobre" data-legal="sobre">Sobre nós</a></li><li><a href="#privacidade" data-legal="privacidade">Política de privacidade</a></li><li><a href="#termos" data-legal="termos">Termos do serviço</a></li><li><a href="#cookies" data-legal="cookies">Preferências de cookies</a></li></ul></div>
+    </div>
+    <div class="legal"><span>Patanhia Serviços para Cães Ltda., CNPJ 00.000.000/0001-00, Duque de Caxias, RJ</span><span>© <span id="year">2026</span> Patanhia</span></div>
+  </div>
+</footer>
+
+<a class="fab js-wa" id="fab" href="#" aria-label="Agendar pelo WhatsApp"><span class="glyph"><svg><use href="#i-wa"/></svg></span><span class="label">Agendar</span></a>
+
+<!-- ===== JANELAS LEGAIS (modelo: revisar com advogado antes de publicar) ===== -->
+<dialog class="legal-dlg" id="dlg-privacidade" aria-labelledby="t-priv">
+  <div class="dlg-head">
+    <h2 id="t-priv">Política de privacidade</h2>
+    <button type="button" class="dlg-x" data-close aria-label="Fechar"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="dlg-body" tabindex="0">
+    <p class="dlg-meta">Atualizada em 28 de novembro de 2026</p>
+    <p class="resumo">Em poucas palavras: usamos o seu nome, telefone e endereço só para buscar, atender e devolver o seu pet. Não vendemos dados. A medição do site só liga se você aceitar. E você pode pedir acesso, correção ou exclusão quando quiser.</p>
+
+    <h3>1. Quem cuida dos seus dados</h3>
+    <p>A Patanhia Serviços para Cães Ltda., CNPJ 00.000.000/0001-00, de Duque de Caxias, RJ, é a controladora dos dados tratados neste site e no atendimento. Para qualquer assunto sobre privacidade, fale com o nosso encarregado pelo e-mail <a href="mailto:privacidade@patanhia.com.br">privacidade@patanhia.com.br</a>.</p>
+
+    <h3>2. Quais dados coletamos</h3>
+    <ul>
+      <li><b>Sobre você:</b> nome, telefone, e-mail quando você informar, endereço e bairro de busca e entrega, e a forma de pagamento que escolher.</li>
+      <li><b>Sobre o seu pet:</b> nome, raça, idade, porte, pelagem, vacinas, alergias, condições de saúde, temperamento, e as fotos e vídeos do atendimento.</li>
+      <li><b>Pagamento:</b> o Pix e o cartão são processados pela instituição de pagamento. Nós não guardamos o número completo do seu cartão.</li>
+      <li><b>Navegação:</b> endereço IP, tipo de aparelho, páginas visitadas e cliques nos botões. Isso só é coletado se você aceitar os cookies de medição (item 8).</li>
+    </ul>
+    <p>Os formulários deste site pedem apenas o nome do pet, o dia e o período. Eles montam uma mensagem e abrem o seu WhatsApp. Nada é enviado para nós até você apertar o botão de enviar no próprio WhatsApp.</p>
+
+    <h3>3. Para que usamos e em qual base legal</h3>
+    <ul>
+      <li>Agendar, buscar, atender, devolver, avisar você e cobrar: execução de contrato e procedimentos preliminares (art. 7º, V, da LGPD).</li>
+      <li>Cumprir obrigações fiscais e contábeis: obrigação legal (art. 7º, II).</li>
+      <li>Responder dúvidas e reclamações, evitar fraudes e defender direitos: legítimo interesse e exercício regular de direitos (art. 7º, IX e VI).</li>
+      <li>Medir audiência e anúncios: o seu consentimento (art. 7º, I).</li>
+      <li>Mostrar fotos do seu pet ou o seu depoimento no site e nas redes: o seu consentimento, pedido separadamente e por escrito.</li>
+    </ul>
+
+    <h3>4. Com quem compartilhamos</h3>
+    <ul>
+      <li>WhatsApp (Meta), onde conversamos com você.</li>
+      <li>Serviços de hospedagem do site e de meios de pagamento.</li>
+      <li>Google e Meta, apenas se você aceitar os cookies de medição.</li>
+      <li>Uma clínica veterinária, em caso de emergência com o seu pet. Passamos só os dados necessários para o atendimento.</li>
+      <li>Contador e autoridades, quando a lei exigir.</li>
+    </ul>
+    <p>Não vendemos nem alugamos os seus dados.</p>
+
+    <h3>5. Dados fora do Brasil</h3>
+    <p>WhatsApp, Google e Meta podem guardar dados em servidores no exterior. Só usamos esses serviços quando eles seguem as regras de transferência internacional do art. 33 da LGPD.</p>
+
+    <h3>6. Por quanto tempo guardamos</h3>
+    <ul>
+      <li>Cadastro e histórico do pet: enquanto você for cliente e por até 5 anos depois, o prazo para defender direitos e cumprir obrigações fiscais.</li>
+      <li>Fotos e vídeos de divulgação: até você pedir a retirada.</li>
+      <li>Dados de medição: no máximo 14 meses.</li>
+    </ul>
+
+    <h3>7. Os seus direitos</h3>
+    <p>Pela LGPD (art. 18), você pode pedir a confirmação de que tratamos seus dados, acesso, correção, anonimização, bloqueio ou eliminação do que for desnecessário, portabilidade, informação sobre com quem compartilhamos, e a revogação do consentimento. Também pode se opor a um tratamento feito sem consentimento.</p>
+    <p>Basta escrever para <a href="mailto:privacidade@patanhia.com.br">privacidade@patanhia.com.br</a> ou chamar no WhatsApp. Respondemos em até 15 dias. Se não ficar satisfeito, você pode reclamar à Autoridade Nacional de Proteção de Dados (gov.br/anpd).</p>
+
+    <h3 id="priv-cookies">8. Cookies</h3>
+    <ul>
+      <li><b>Essenciais:</b> guardam a sua escolha sobre cookies neste aparelho. Sem eles o site não lembra o que você decidiu.</li>
+      <li><b>Medição e anúncios</b> (Google Analytics e Meta Pixel): só são carregados se você aceitar. Eles nos mostram quantas pessoas chegam ao site e clicam em agendar.</li>
+    </ul>
+    <p>Você pode mudar de ideia quando quiser em “Preferências de cookies”, no rodapé. Também pode bloquear cookies nas configurações do navegador.</p>
+    <p><button type="button" class="linkish" data-cookie-open hidden>Alterar a minha escolha de cookies</button></p>
+
+    <h3>9. Segurança</h3>
+    <p>Usamos conexão segura no site, acesso restrito à equipe aos dados dos clientes e verificação em duas etapas no WhatsApp Business. Se acontecer um incidente que possa causar risco a você, avisamos você e a ANPD.</p>
+
+    <h3>10. Crianças e adolescentes</h3>
+    <p>O serviço é contratado por maiores de 18 anos. Não coletamos dados de menores de propósito. Se você perceber que isso aconteceu, nos avise para apagarmos.</p>
+
+    <h3>11. Mudanças nesta política</h3>
+    <p>Se alterarmos algo importante, avisamos no site e atualizamos a data no topo.</p>
+  </div>
+</dialog>
+
+<dialog class="legal-dlg" id="dlg-termos" aria-labelledby="t-termos">
+  <div class="dlg-head">
+    <h2 id="t-termos">Termos do serviço</h2>
+    <button type="button" class="dlg-x" data-close aria-label="Fechar"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="dlg-body" tabindex="0">
+    <p class="dlg-meta">Atualizados em 28 de novembro de 2026</p>
+    <p class="resumo">Em poucas palavras: o horário só vale depois da nossa confirmação. Remarcar é grátis até 24 horas antes. Só atendemos pets com as vacinas em dia. E se algo acontecer com o seu pet durante o atendimento, avisamos na hora e cuidamos do que for preciso.</p>
+
+    <h3>1. Sobre estes termos</h3>
+    <p>Eles valem para o agendamento e o uso dos serviços da Patanhia (banho, tosa, leva e traz e planos mensais), pelo site e pelo WhatsApp. O Código de Defesa do Consumidor continua valendo, e nada aqui reduz os seus direitos.</p>
+
+    <h3>2. Como funciona o agendamento</h3>
+    <ul>
+      <li>Ao escolher o dia e o período no site, abrimos o seu WhatsApp com a mensagem pronta.</li>
+      <li>O horário só está garantido depois da nossa confirmação por mensagem.</li>
+      <li>Atendemos em dois períodos: manhã, das 8h às 12h, e tarde, das 13h às 18h. Combinamos a hora aproximada da busca na confirmação.</li>
+      <li>Atendemos os bairros listados no site. Se o seu não estiver lá, consulte: às vezes dá para encaixar.</li>
+    </ul>
+
+    <h3>3. Busca, atendimento e entrega</h3>
+    <ul>
+      <li>Você, ou a pessoa que indicar (um familiar, o porteiro), entrega o pet na porta e o recebe de volta.</li>
+      <li>Avisamos pelo WhatsApp quando saímos com o pet e quando chegamos de volta.</li>
+      <li>O pet viaja sozinho, em carro climatizado, em caixa higienizada. Atendemos um pet por vez.</li>
+      <li>Se ninguém estiver no endereço, tentamos contato e aguardamos até 10 minutos. Depois disso, remarcamos o atendimento (item 6).</li>
+    </ul>
+
+    <h3>4. Atrasos</h3>
+    <p>Se prevermos um atraso de mais de 20 minutos, avisamos você pelo WhatsApp. Se você não puder esperar, remarcamos sem custo. Do seu lado, pedimos tolerância de até 10 minutos na entrega e na devolução.</p>
+
+    <h3>5. Vacinas e saúde exigidas</h3>
+    <ul>
+      <li><b>Cães:</b> vacina múltipla (V8 ou V10) e antirrábica em dia, e vermífugo e antipulgas e carrapatos em dia. A vacina contra a gripe canina é recomendada, mas não obrigatória.</li>
+      <li><b>Gatos:</b> vacina múltipla (V3, V4 ou V5) e antirrábica em dia.</li>
+      <li><b>Filhotes:</b> só depois de terminar o protocolo de vacinas e de esperar o prazo que o veterinário indicar, em geral de 7 a 15 dias após a última dose.</li>
+      <li><b>Comprovante:</b> mande uma foto da carteira de vacinação pelo WhatsApp antes do primeiro atendimento e a cada vacina renovada.</li>
+    </ul>
+    <p>Vamos remarcar, sem custo para você, se o pet estiver com vacina vencida, com doença contagiosa em tratamento (como sarna, micose ou tosse dos canis), ou em pós-operatório sem liberação do veterinário. Fêmeas no cio ou em gestação avançada: converse com a gente antes, avaliamos caso a caso. Se o pet estiver com muitas pulgas ou carrapatos, só aplicamos o tratamento com a sua autorização e o custo informado antes.</p>
+
+    <h3>6. Remarcar, cancelar e faltar</h3>
+    <ul>
+      <li>Remarcações e cancelamentos com até 24 horas de antecedência são gratuitos, pelo WhatsApp.</li>
+      <li>Com menos de 24 horas, remarcamos uma vez sem custo, se houver vaga.</li>
+      <li>Se ninguém atender na hora da busca, ou se o aviso vier depois de o carro já ter saído, pode ser cobrada uma taxa de deslocamento. Ela é sempre informada antes de você confirmar o agendamento.</li>
+    </ul>
+
+    <h3>7. Planos mensais</h3>
+    <ul>
+      <li>Pagamento por Pix, cartão ou débito recorrente, a escolher na contratação. O plano renova todo mês.</li>
+      <li>Não existe fidelidade nem multa. Para cancelar, avise pelo WhatsApp antes da próxima cobrança. Você usa os banhos do mês já pago.</li>
+      <li>Se mudarmos o valor de um plano, avisamos antes da cobrança em que ele passa a valer.</li>
+      <li>Contratou à distância (pelo site ou WhatsApp)? Você pode desistir em até 7 dias, como diz o art. 49 do Código de Defesa do Consumidor, e devolvemos o valor pago, descontando só o que você já tiver usado.</li>
+    </ul>
+
+    <h3>8. Garantia Banho Satisfeito</h3>
+    <p>Se você não gostar do primeiro banho, devolvemos 100% do valor, sem perguntas. Se algum detalhe não ficou como você queria, refazemos em até 48 horas, com leva e traz, sem custo. É só chamar no WhatsApp. A garantia soma-se aos seus direitos legais.</p>
+
+    <h3>9. Se o seu pet se machucar</h3>
+    <p><b>O que fazemos para evitar.</b> Atendemos um pet por vez e nunca o deixamos sozinho na secagem. Não usamos sedação nem remédios. Temos cuidado extra com filhotes, idosos, cães de focinho curto e pets com problema de coração. Se o pet ficar muito estressado, paramos e avisamos você.</p>
+    <p><b>O que pedimos a você.</b> Conte antes: alergias, doenças de pele, problemas de coração, respiração ou articulações, cirurgias recentes, remédios em uso, medo de barulho e qualquer histórico de mordida. Isso nos deixa escolher os produtos e a forma de atender.</p>
+    <p><b>Se houver um problema</b> (corte, irritação, queda, mal-estar, reação a produto), paramos, prestamos os primeiros cuidados e avisamos você na hora, por mensagem e ligação. Se for preciso, levamos o pet à clínica veterinária da sua preferência ou à mais próxima, e ficamos com ele até você chegar.</p>
+    <p><b>Quem paga o veterinário.</b></p>
+    <ul>
+      <li>Se o problema vier de uma falha nossa, no atendimento ou no transporte (um corte, uma queimadura de secador, uma queda, uma fuga), arcamos com o atendimento veterinário e os remédios necessários para a recuperação, com os comprovantes. Isso vale sem prejuízo dos seus direitos de consumidor.</li>
+      <li>Se vier de uma condição que você não informou, ou de uma reação que não dava para prever e sem falha nossa, o custo veterinário é do tutor. Mesmo assim ajudamos com o encaminhamento e com o relato do que aconteceu.</li>
+      <li>Quando houver dúvida sobre a causa, registramos fotos e o relato, conversamos com o veterinário e com você, e buscamos uma solução justa.</li>
+    </ul>
+    <p>Notou algo diferente depois da entrega? Mande uma foto pelo WhatsApp o quanto antes, para a gente verificar.</p>
+    <p><b>Pets que mordem.</b> Cães com histórico de agressividade precisam ser avisados antes. Por segurança, podemos interromper o atendimento e cobrar só o que foi feito. O tutor responde pelos danos que o pet causar, como prevê o art. 936 do Código Civil.</p>
+
+    <h3>10. Tosa e pelagem</h3>
+    <p>Pelos muito embaraçados podem exigir tosa curta, para não machucar o pet. Isso só é feito com a sua autorização prévia por mensagem. Se encontrarmos feridas, parasitas ou nódulos, mostramos com foto e sugerimos uma consulta. Não fazemos diagnóstico.</p>
+
+    <h3>11. Fotos e vídeos</h3>
+    <p>Mandamos fotos do banho para você pelo WhatsApp. Para usar as imagens do seu pet no site ou nas redes, pedimos a sua autorização separada, que você pode retirar quando quiser.</p>
+
+    <h3>12. Preços e pagamento</h3>
+    <p>Os valores são informados antes de você confirmar. Enviar acessórios de valor com o pet (coleiras, roupas) é por sua conta e risco, então prefira mandar só o necessário.</p>
+
+    <h3>13. Dúvidas e reclamações</h3>
+    <p>Fale com a gente pelo WhatsApp ou em <a href="mailto:contato@patanhia.com.br">contato@patanhia.com.br</a>. Respondemos por escrito.</p>
+
+    <h3>14. Mudanças e foro</h3>
+    <p>Se mudarmos estes termos, avisamos no site e atualizamos a data no topo. Os termos que valem para você são os da data do seu agendamento. Para resolver qualquer disputa, fica eleito o foro de Duque de Caxias, RJ, sem prejuízo do foro do domicílio do consumidor.</p>
+  </div>
+</dialog>
+
+<dialog class="legal-dlg page" id="dlg-sobre" aria-labelledby="t-sobre">
+  <div class="dlg-head">
+    <a class="logo" href="#inicio" data-close aria-label="Patanhia, voltar ao início"><svg width="100" height="30" role="img" aria-label="patanhia"><use href="#logo-h" width="100%" height="100%"/></svg></a>
+    <button type="button" class="btn btn-quiet sobre-back" data-close>Voltar ao site</button>
+  </div>
+  <div class="dlg-body" tabindex="0">
+    <div class="sobre">
+      <section class="sobre-hero" aria-labelledby="t-sobre">
+        <h1 id="t-sobre">A gente cuida do seu cão como quem divide a casa com ele.</h1>
+        <p>A Patanhia é um serviço de banho e tosa com leva e traz em Duque de Caxias. Um cão por vez, do portão ao sofá.</p>
+      </section>
+
+      <section class="sobre-two" aria-labelledby="s-hist">
+        <h2 id="s-hist">Como a Patanhia começou</h2>
+        <div>
+          <!-- EDITAR: trocar por a história real de quem fundou a Patanhia, com nome e foto da equipe -->
+          <p>Tudo começou com uma cena comum: o cão que adora o tutor e odeia o dia de banho. Fila, latido de fundo, carro, caixa de transporte, espera. Quando voltava, vinha cheiroso e cansado.</p>
+          <p>A gente achou que dava para fazer diferente. Tirar a fila, tirar o barulho, buscar na porta e deixar você ver cada etapa pelo celular. Foi assim que nasceu a Patanhia, em Duque de Caxias.</p>
+          <p class="puxada">Banho marcado, sofá liberado.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="s-cren">
+        <h2 id="s-cren">No que a gente acredita</h2>
+        <div class="crencas">
+          <div>
+            <svg width="56" height="56" aria-hidden="true"><use href="#b-cuidado" width="56" height="56"/></svg>
+            <h3>Um cão por vez</h3>
+            <p>Sem baia, sem fila e sem latido de outros cães. O seu cão tem a atenção inteira de uma pessoa.</p>
+          </div>
+          <div>
+            <svg width="56" height="56" aria-hidden="true"><use href="#b-passeio" width="56" height="56"/></svg>
+            <h3>Você acompanha</h3>
+            <p>Fotos e vídeos pelo WhatsApp, da saída até a volta. Você sabe como ele está o tempo todo.</p>
+          </div>
+          <div>
+            <svg width="56" height="56" aria-hidden="true"><use href="#b-saude" width="56" height="56"/></svg>
+            <h3>Cuidado sem pressa</h3>
+            <p>Cada profissional atende no máximo seis cães por dia. É o tempo que um banho bem feito pede.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sobre-two" aria-labelledby="s-quem">
+        <h2 id="s-quem">Quem cuida do seu cão</h2>
+        <div>
+          <p>O mesmo profissional atende o seu cão em todos os banhos. Ele aprende o que o seu cão gosta, onde tem cócegas e o que é melhor evitar.</p>
+          <p>Usamos produtos hipoalergênicos e sem parabenos, com opções para pele sensível, filhotes e pelo longo. Se o veterinário indicou um produto específico, é só mandar que usamos o seu.</p>
+        </div>
+      </section>
+
+      <section class="sobre-two" aria-labelledby="s-onde">
+        <h2 id="s-onde">Onde e quando atendemos</h2>
+        <div>
+          <p>Atendemos de segunda a sábado, das 8h às 18h, nos bairros de Duque de Caxias ao lado da nossa base. Assim o seu cão passa pouco tempo no carro.</p>
+          <div class="chips sobre-chips">
+            <span>Centro</span><span>Jardim 25 de Agosto</span><span>Vila São Luiz</span><span>Parque Duque</span><span>Gramacho</span><span>Jardim Primavera</span><span>Olavo Bilac</span><span>Bar dos Cavaleiros</span><span>Parque Lafaiete</span><span>Centenário</span><span>Saracuruna</span><span>Pilar</span>
+          </div>
+          <p>Não achou o seu bairro? Chama a gente, às vezes dá para encaixar.</p>
+        </div>
+      </section>
+
+      <section class="sobre-cta" aria-labelledby="s-cta">
+        <h2 id="s-cta">Vamos marcar o primeiro banho?</h2>
+        <p>Se você não gostar do primeiro banho, devolvemos 100% do valor.</p>
+        <div class="sobre-cta-btns">
+          <a class="btn btn-primary" href="#contato" data-goto="#contato"><span class="glyph"><svg><use href="#i-cal"/></svg></span>Pedir um horário</a>
+          <a class="btn btn-quiet btn-wa js-wa" href="#"><span class="glyph"><svg><use href="#i-wa"/></svg></span>Falar no WhatsApp</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</dialog>
+
+<!-- ===== AVISO DE COOKIES (só aparece quando há rastreamento configurado) ===== -->
+<div class="cookie" id="cookie" role="region" aria-labelledby="cookie-t" hidden>
+  <h2 id="cookie-t">Cookies, rapidinho.</h2>
+  <p>Usamos um cookie essencial para lembrar a sua escolha. Se você aceitar, também medimos de onde vêm os agendamentos, para melhorar o site. Mais detalhes na <a href="#privacidade" data-legal="privacidade-cookies">política de privacidade</a>.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-primary" data-cookie="aceitar">Aceitar medição</button>
+    <button type="button" class="btn btn-quiet" data-cookie="essenciais">Só o essencial</button>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
