@@ -1,6 +1,6 @@
 (() => {
   // ===== CONFIGURAÇÃO: número real (DDI + DDD + número, só dígitos) =====
-  const WHATSAPP = "5521966645489";
+  const WHATSAPP = "5521900000000";
   const MSG_PADRAO = "Olá! Vim pelo site e quero agendar um banho para o meu pet.";
 
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;

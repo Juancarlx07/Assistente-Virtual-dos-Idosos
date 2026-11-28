@@ -27,8 +27,8 @@ Para ver a página: `python3 -m http.server 8000` e abrir `http://localhost:8000
 
 Tudo isto hoje é fictício ou provisório:
 
-- Em `js/app.js`: `WHATSAPP` (hoje `5521966645489`) e o objeto `TRACK` (IDs do Google Analytics e do Meta Pixel, vazios por padrão; o aviso de cookies só aparece quando algum ID está preenchido).
-- Em `index.html`: CNPJ `00.000.000/0001-00`, e-mails `contato@` e `privacidade@patanhia.com.br`, link do Instagram, bairros atendidos, horários, números da seção "agenda" (31 de 40, 9 horários livres, nota 4,9 em 312 avaliações) e a tabela "Se fosse avulso" (preços avulsos ilustrativos).
+- Em `js/app.js`: `WHATSAPP` (hoje `5521900000000`, número fictício) e o objeto `TRACK` (IDs do Google Analytics e do Meta Pixel, vazios por padrão; o aviso de cookies só aparece quando algum ID está preenchido).
+- Em `index.html`: CNPJ `00.000.000/0001-00`, e-mails `contato@` e `privacidade@exemplo.com` (fictícios), link do Instagram, bairros atendidos, horários, números da seção "agenda" (31 de 40, 9 horários livres, nota 4,9 em 312 avaliações) e a tabela "Se fosse avulso" (preços avulsos ilustrativos).
 - Depoimentos: os três blocos têm `data-placeholder`. Só entram textos reais, com autorização de Mariana Souza, Rafael Andrade e Camila Lopes. Nunca invente falas sob rosto de pessoa real.
 - Página Sobre (`#dlg-sobre`): a história é genérica. Há um comentário marcando onde entra a história real e a foto da equipe.
 - Textos legais (`#dlg-privacidade`, `#dlg-termos`): são um modelo. Um advogado precisa revisar, em especial o item 9 dos termos (acidentes) e o direito de desistir do plano em 7 dias. As regras de tolerância, taxa de deslocamento e prazo de guarda de dados são padrões a confirmar.
@@ -47,3 +47,7 @@ Tudo isto hoje é fictício ou provisório:
 - Janelas (política, termos, Sobre) são `<dialog class="legal-dlg">` abertas por links com `data-legal="privacidade|termos|sobre|cookies"` ou pelo hash da URL (`#sobre`).
 - Qualquer link ou botão do WhatsApp usa a classe `js-wa`, e o JS monta o endereço. Para uma mensagem própria, use `data-msg="..."`.
 - Depois de editar, teste em 1440 e 390 de largura e confira o console. Rode `python3 scripts/build.py` antes de entregar o arquivo único.
+
+## Modo portfólio
+
+Esta cópia é um projeto de portfólio. WhatsApp, e-mails (`@exemplo.com`), CNPJ, preços e depoimentos são fictícios de propósito, e a faixa `.demo-bar` no topo e a linha no rodapé avisam isso. Antes de usar com um cliente real, remova a faixa (`.demo-bar` no `index.html` e no CSS), a frase no `.legal` do rodapé e o `top:50px`/`top:46px` do `.site-header`, que volta a `14px`/`10px`.

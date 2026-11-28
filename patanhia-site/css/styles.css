@@ -111,7 +111,7 @@ p{max-width:62ch;text-wrap:pretty}
    HEADER (material translúcido — apple-design §12)
    ========================================================= */
 .site-header{
-  position:fixed;color:var(--oliva-500);z-index:80;top:14px;left:50%;transform:translateX(-50%);
+  position:fixed;color:var(--oliva-500);z-index:80;top:50px;left:50%;transform:translateX(-50%);
   width:min(var(--wrap) - 2 * 24px, calc(100% - 24px));
   height:64px;padding:0 10px 0 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;
   background:rgba(244,234,219,.96);
@@ -634,7 +634,7 @@ footer{padding:0 0 40px}
 }
 @media (max-width:640px){
   body{font-size:16px}
-  .site-header{top:10px;height:58px;padding-left:16px}
+  .site-header{top:46px;height:58px;padding-left:16px}
   .header-cta{width:44px;padding:0;justify-content:center}
   .header-cta .label{display:none}
   .hero{padding-top:112px}
@@ -840,3 +840,5 @@ html:has(dialog[open]){overflow:hidden}
 .dlg-body a.btn{text-decoration:none}
 .dlg-body a.btn-primary{color:var(--espuma)}
 .dlg-body a.btn-quiet{color:var(--ink)}
+
+.demo-bar{position:sticky;top:0;z-index:90;height:36px;display:flex;align-items:center;justify-content:center;background:var(--areia-200);color:var(--oliva-700);text-align:center;font-size:.85rem;font-weight:500;padding:0 16px;line-height:1.1}
