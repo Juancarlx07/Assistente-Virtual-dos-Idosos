@@ -776,7 +776,7 @@ html:has(dialog[open]){overflow:hidden}
 .sobre{max-width:1120px;margin:0 auto;padding:clamp(20px,3vw,32px) var(--gutter) 88px;display:grid;gap:clamp(56px,8vw,104px)}
 .sobre h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.12}
 .sobre-hero{background:var(--oliva-500);border-radius:var(--r-lg);padding:clamp(32px,6vw,80px)}
-.sobre-hero h1{color:var(--on-oliva);font-size:clamp(2rem,5.4vw,3.8rem);line-height:1.04;max-width:18ch;text-wrap:balance}
+.sobre-hero h2{color:var(--on-oliva);font-size:clamp(2rem,5.4vw,3.8rem);line-height:1.04;max-width:18ch;text-wrap:balance}
 .sobre-hero p{color:var(--on-oliva-2);font-size:clamp(1.1rem,1.5vw,1.3rem);max-width:46ch;margin-top:22px}
 .sobre-two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,80px);align-items:start}
 .sobre-two p{max-width:58ch;font-size:1.08rem}
