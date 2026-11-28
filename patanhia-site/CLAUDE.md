@@ -29,7 +29,7 @@ Tudo isto hoje é fictício ou provisório:
 
 - Em `js/app.js`: `WHATSAPP` (hoje `5521900000000`, número fictício) e o objeto `TRACK` (IDs do Google Analytics e do Meta Pixel, vazios por padrão; o aviso de cookies só aparece quando algum ID está preenchido).
 - Em `index.html`: CNPJ `00.000.000/0001-00`, e-mails `contato@` e `privacidade@exemplo.com` (fictícios), link do Instagram, bairros atendidos, horários, números da seção "agenda" (31 de 40, 9 horários livres, nota 4,9 em 312 avaliações) e a tabela "Se fosse avulso" (preços avulsos ilustrativos).
-- Depoimentos: os três blocos têm `data-placeholder`. Só entram textos reais, com autorização de Mariana Souza, Rafael Andrade e Camila Lopes. Nunca invente falas sob rosto de pessoa real.
+- Depoimentos: os três blocos têm `data-placeholder` e usam pessoas fictícias (Ana Ribeiro, Bruno Costa e Carla Mendes), com iniciais no lugar de foto. Para uso real, só entram textos e fotos de clientes reais, com autorização por escrito. Nunca invente falas sob rosto de pessoa real.
 - Página Sobre (`#dlg-sobre`): a história é genérica. Há um comentário marcando onde entra a história real e a foto da equipe.
 - Textos legais (`#dlg-privacidade`, `#dlg-termos`): são um modelo. Um advogado precisa revisar, em especial o item 9 dos termos (acidentes) e o direito de desistir do plano em 7 dias. As regras de tolerância, taxa de deslocamento e prazo de guarda de dados são padrões a confirmar.
 - Fotos: o manual pede tutor e cão juntos, em descanso. As atuais mostram só os cães.
@@ -37,7 +37,7 @@ Tudo isto hoje é fictício ou provisório:
 ## Decisões em aberto
 
 - Nome da marca: Patanhia ou Pet Companhia.
-- A marca é de cães, mas o FAQ e os termos dizem que atendem gatos. Decidir e alinhar os três lugares.
+- Gatos: a marca é só de cães e as menções a gatos foram removidas do FAQ e dos termos. Se o cliente atender gatos, é preciso reintroduzir a pergunta do FAQ e a linha de vacinas nos termos.
 - Licença da Briston para trocar a Fraunces (uma linha no `@font-face`, em `css/styles.css`).
 - Os pedidos do formulário só vão para o WhatsApp, não ficam guardados. Se o cliente quiser uma lista, é preciso um serviço de apoio.
 
