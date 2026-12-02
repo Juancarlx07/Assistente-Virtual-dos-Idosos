@@ -141,5 +141,7 @@ como "evitar"/"alergia" e evita repetir o tipo de gesto usado há pouco.
 
 - [`docs/validacao.md`](docs/validacao.md) — roteiro de entrevistas, protótipo
   manual e como medir autenticidade.
+- [`docs/site-lacunas.md`](docs/site-lacunas.md) — site institucional: o que falta preencher
+  (conteúdo em `src/site/conteudo.ts`).
 - [`docs/modelo-negocio.md`](docs/modelo-negocio.md) — prós e contras de
   assinatura, comissão e gesto avulso.
